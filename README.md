@@ -1,39 +1,43 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C6FF&height=200&section=header&text=Sharath%20M%20H&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20Developer&descAlignY=57&descSize=18" width="100%" alt="Sharath M H, Backend Developer" />
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C6FF&height=210&section=header&text=Sharath%20M%20H&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Backend%20Engineer%20%7C%20Python%20%C2%B7%20Django&descAlignY=58&descSize=18" width="100%" alt="Sharath M H - Backend Engineer" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Django+%26+Django+REST+Framework;Async+processing+with+Celery+%26+Redis;Containerised%2C+tested+and+deployed" alt="Typing SVG" />
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=Django+%26+Django+REST+Framework;Async+Workloads+with+Celery+%26+Redis;Containerized%2C+Tested+%26+Deployed" alt="Typing SVG" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sharath-m-h-24100a30a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sharathmh25@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://leetcode.com/u/sorami25/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-</p>
+  <br/>
 
----
-
-## 👋 Hey, I'm Sharath!
-
-I build APIs and asynchronous systems with **Python and Django**, backed by a strong foundation in computer science.
-
-- 🔭 **Building:** a Financial Ledger Engine, a Multi-Tenant SaaS application and a Real-Time Notification System
-- ⚙️ **Backend:** Django, Django REST Framework, Celery and Redis
-- 🧠 **Foundations:** Operating Systems, Computer Networks, Computer Organization & Architecture
-- 💬 **Ask me about:** REST APIs, task queues, caching and Linux
-- 🤝 **Open to collaborating on:** IoT and software projects
+  <a href="https://www.linkedin.com/in/sharath-m-h-24100a30a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sharathmh25@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://leetcode.com/u/sorami25/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+</div>
 
 ---
 
-## 🎯 What I Focus On
+## 👋 Hey, I'm Sharath
 
-| Area | What it means in practice |
-|------|---------------------------|
-| **API Design** | REST endpoints with validation, authentication and pagination |
-| **Async Processing** | Moving slow work to background jobs with Celery and Redis |
-| **Data Integrity** | Relational modelling and safe transactions in MySQL |
-| **Delivery** | Docker, CI/CD pipelines, unit testing and deployment on Render |
+Backend-focused developer building clean APIs, transactional data layers, and asynchronous systems with **Python and Django**, grounded in core computer science.
+
+- 🔭 **Building:** Double-Entry Financial Ledger Engine, Multi-Tenant SaaS with RBAC, and a Real-Time Notification System
+- ⚙️ **Core Stack:** Django, Django REST Framework, Celery, Redis, MySQL
+- 🧠 **CS Foundations:** Operating Systems, Computer Networks, Computer Organization & Architecture
+- 💬 **Talk to me about:** REST APIs, queues, caching, Linux, and system design
+- 🤝 **Open to:** IoT collaborations and backend engineering projects
+
+---
+
+## 🎯 Engineering Focus
+
+| Pillar | In Practice |
+| :--- | :--- |
+| **API Architecture** | Versioned REST endpoints with strict validation, auth, and pagination |
+| **Async Pipelines** | Background jobs, retries, and caching via Celery and Redis |
+| **Data Integrity** | Normalized schemas, UUID keys, auditability, and safe MySQL transactions |
+| **Delivery & Ops** | Dockerized builds, GitHub Actions CI/CD, unit tests, and Render deployments |
 
 ---
 
@@ -41,14 +45,14 @@ I build APIs and asynchronous systems with **Python and Django**, backed by a st
 
 <div align="center">
 
-| Area | Technologies |
-|:----:|:------------:|
+| Layer | Tools & Technologies |
+| :---: | :---: |
 | **Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,c" alt="Python, C++, C" /> |
-| **Backend** | <a href="https://www.djangoproject.com/"><img src="https://skillicons.dev/icons?i=django" height="48" alt="Django" /></a>&nbsp;&nbsp;<a href="https://www.django-rest-framework.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/encode/django-rest-framework/main/docs/img/logo-dark.png" /><img src="https://raw.githubusercontent.com/encode/django-rest-framework/main/docs/img/logo-light.png" height="55" alt="Django REST Framework" /></picture></a>&nbsp;&nbsp;<a href="https://docs.celeryq.dev/"><img src="https://raw.githubusercontent.com/celery/celery/main/docs/images/celery_512.png" height="48" alt="Celery" /></a><br/>Django · Django REST Framework · Celery |
-| **Data & Caching** | <img src="https://skillicons.dev/icons?i=mysql,redis" alt="MySQL, Redis" /> |
-| **DevOps & Deployment** | <img src="https://skillicons.dev/icons?i=docker,githubactions" alt="Docker, GitHub Actions" /><br/>CI/CD · Render |
-| **Testing** | <img src="assets/unittest.svg" height="48" alt="Unit testing" /><br/>Unit Testing |
-| **Tools** | <img src="https://skillicons.dev/icons?i=linux,git,github" alt="Linux, Git, GitHub" /> |
+| **Backend** | <a href="https://www.djangoproject.com/"><img src="https://skillicons.dev/icons?i=django" height="48" alt="Django" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.django-rest-framework.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/encode/django-rest-framework/main/docs/img/logo-dark.png" /><img src="https://raw.githubusercontent.com/encode/django-rest-framework/main/docs/img/logo-light.png" height="48" alt="Django REST Framework" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://docs.celeryq.dev/"><img src="https://raw.githubusercontent.com/celery/celery/main/docs/images/celery_512.png" height="48" alt="Celery" /></a><br/><sub>Django · Django REST Framework · Celery</sub> |
+| **Databases & Cache** | <img src="https://skillicons.dev/icons?i=mysql,redis" alt="MySQL, Redis" /> |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=docker,githubactions" alt="Docker, GitHub Actions" /><br/><sub>CI/CD · Render</sub> |
+| **Testing** | <img src="https://img.shields.io/badge/Unit_Testing-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Unit Testing" />&nbsp;<img src="https://img.shields.io/badge/CI%2FCD_Checks-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD Checks" /> |
+| **Workflow** | <img src="https://skillicons.dev/icons?i=linux,git,github" alt="Linux, Git, GitHub" /> |
 
 </div>
 
@@ -56,75 +60,70 @@ I build APIs and asynchronous systems with **Python and Django**, backed by a st
 
 ## 🚀 Featured Projects
 
-### 💰 [Double-Entry Financial Ledger Engine](https://github.com/Sharathmh25/High-Throughoutput-Double-Entry-Financial-Ledger-Engine)
-A Django backend for recording money movement using double-entry accounting, with a goal of high throughput.
-
-- **In the code:** data models for accounts, transactions (UUID keys), ledger entries and audit records
-- **Status:** 🚧 In development
-
-### 🏢 [Multi-Tenant SaaS with RBAC Engine](https://github.com/Sharathmh25/Multi_Tenant_Saas_Appliaction_With_RBAC_Engineine)
-A SaaS backend where multiple organisations share one application, with role-based access control.
-
-- **In the code:** Django project setup and a GitHub Actions CI/CD workflow
-- **Status:** 🚧 Early development
-
-### 🔔 [Real-Time Notification System](https://github.com/Sharathmh25/Real-Time-Notification-System)
-A backend intended to deliver notifications to users as events happen.
-
-- **In the code:** product CRUD REST API with pagination, and user registration
-- **Status:** 🚧 In development
+<table>
+  <tr>
+    <td valign="top" width="33.33%">
+      <h3>💰 <a href="https://github.com/Sharathmh25/High-Throughoutput-Double-Entry-Financial-Ledger-Engine">Financial Ledger Engine</a></h3>
+      <p>High-throughput Django ledger using double-entry accounting for money movement.</p>
+      <ul>
+        <li>Accounts, UUID transactions, entries &amp; audit trail</li>
+        <li><strong>Status:</strong> 🚧 In development</li>
+      </ul>
+    </td>
+    <td valign="top" width="33.33%">
+      <h3>🏢 <a href="https://github.com/Sharathmh25/Multi_Tenant_Saas_Appliaction_With_RBAC_Engineine">Multi-Tenant SaaS + RBAC</a></h3>
+      <p>Shared-application SaaS backend with role-based access control.</p>
+      <ul>
+        <li>Django setup &amp; GitHub Actions CI/CD workflow</li>
+        <li><strong>Status:</strong> 🚧 Early development</li>
+      </ul>
+    </td>
+    <td valign="top" width="33.33%">
+      <h3>🔔 <a href="https://github.com/Sharathmh25/Real-Time-Notification-System">Notification System</a></h3>
+      <p>Event-driven backend designed for timely user notifications.</p>
+      <ul>
+        <li>User auth &amp; paginated product CRUD APIs</li>
+        <li><strong>Status:</strong> 🚧 In development</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📊 My Coding Universe ✨
+## 📊 Snapshot
 
-### 📈 Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sharathmh25&theme=tokyo-night&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
+<div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sharathmh25&theme=tokyonight" width="100%" alt="Profile summary" />
-</p>
-
-### ⚡ Performance
-
-<p align="center">
+  <br/><br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sharathmh25&theme=tokyonight" width="49%" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=Sharathmh25&theme=tokyonight&hide_border=true" width="49%" alt="Commit streak" />
-</p>
-
-<p align="center">
+  <br/><br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sharathmh25&theme=tokyonight" width="32%" alt="Repos per language" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sharathmh25&theme=tokyonight" width="32%" alt="Commits per language" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sharathmh25&theme=tokyonight&utcOffset=5.5" width="32%" alt="Productive hours" />
-</p>
-
-### 🧩 LeetCode
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/sorami25?theme=nord&ext=heatmap" width="65%" alt="LeetCode stats and heatmap" />
-</p>
-
-### 🐍 Snake eating my commits
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Sharathmh25/Sharathmh25/output/snake.svg" width="100%" alt="Contribution snake" />
-</p>
+  <br/><br/>
+  <img src="https://leetcard.jacoblin.cool/sorami25?theme=nord&ext=heatmap" width="72%" alt="LeetCode stats and heatmap" />
+</div>
 
 ---
 
-## 💌 Say Hi!
+## 💌 Let's Connect
 
-<p align="center">Got an idea, a bug or a cool project? Come say hello! 🚀</p>
+<div align="center">
+  <p>Have an idea, an architecture question, or a project to collaborate on? Reach out.</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sharath-m-h-24100a30a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sharathmh25@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://leetcode.com/u/sorami25/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-</p>
+  <a href="https://www.linkedin.com/in/sharath-m-h-24100a30a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sharathmh25@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://leetcode.com/u/sorami25/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C6FF&height=100&section=footer" width="100%" alt="" />
-</p>
+  <br/><br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C6FF&height=105&section=footer" width="100%" alt="" />
+</div>
