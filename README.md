@@ -103,7 +103,7 @@ Backend-focused developer building clean APIs, transactional data layers, and as
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sharathmh25&theme=tokyonight" width="32%" alt="Commits per language" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sharathmh25&theme=tokyonight&utcOffset=5.5" width="32%" alt="Productive hours" />
   <br/><br/>
-  <img src="https://leetcard.jacoblin.cool/sorami25?theme=nord&ext=heatmap" width="72%" alt="LeetCode stats and heatmap" />
+  <img src="https://leetcard.jacoblin.cool/Sharath_M_H?theme=nord&ext=heatmap" width="72%" alt="LeetCode stats and heatmap" />
 </div>
 
 ---
@@ -119,7 +119,7 @@ Backend-focused developer building clean APIs, transactional data layers, and as
   <a href="mailto:sharathmh25@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://leetcode.com/u/sorami25/">
+  <a href="https://leetcode.com/u/Sharath_M_H/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
 
