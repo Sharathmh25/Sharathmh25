@@ -5,13 +5,13 @@
 
   <br/>
 
-  <a href="https://leetcode.com/u/Sharath_M_H/">
+  <a href="https://www.linkedin.com/in/sharath-m-h-24100a30a/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:sharathmh25@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://leetcode.com/u/sorami25/">
+  <a href="https://leetcode.com/u/Sharath_M_H/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
 </div>
