@@ -5,7 +5,7 @@
 
   <br/>
 
-  <a href="https://www.linkedin.com/in/sharath-m-h-24100a30a/">
+  <a href="https://leetcode.com/u/Sharath_M_H/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:sharathmh25@gmail.com">
