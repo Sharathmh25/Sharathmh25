@@ -2,7 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C6FF&height=210&section=header&text=Sharath%20M%20H&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Backend%20Engineer%20%7C%20Python%20%C2%B7%20Django&descAlignY=58&descSize=18" width="100%" alt="Sharath M H - Backend Engineer" />
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=Django+%26+Django+REST+Framework;Async+Workloads+with+Celery+%26+Redis;Containerized%2C+Tested+%26+Deployed" alt="Typing SVG" />
-
   <br/>
 
   <a href="https://www.linkedin.com/in/sharath-m-h-24100a30a/">
